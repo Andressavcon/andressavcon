@@ -1,72 +1,45 @@
 # Andressa Vargas Conrado
-### Desenvolvedora Full Stack | Java • Spring Boot • React • Next.js • TypeScript
 
-Desenvolvedora Full Stack com experiência no desenvolvimento de sistemas de ponta a ponta em ambiente industrial de grande porte. Atuo com **Java (Spring Boot)** no backend e **React/Next.js (TypeScript)** no frontend, aplicando princípios de SOLID, Clean Code e padrões de arquitetura para garantir manutenibilidade e escalabilidade.
+### Desenvolvedora Full Stack · Java · Spring Boot · React · Next.js · TypeScript
 
-Minha transição a partir da **Engenharia Civil** me proporcionou base analítica, raciocínio estruturado e foco em requisitos, qualidades que aplico diretamente na engenharia e qualidade do software que entrego. Tenho histórico de entrega autônoma em projetos de alta complexidade técnica, envolvendo **automação industrial (CAD), digitalização de processos e sistemas multilíngues integrados a Inteligência Artificial**.
+Há 2 anos crio sistemas web para a engenharia de produto da WEG, do banco de dados à interface. Vim da engenharia civil e trouxe de lá o hábito de planejar antes de construir.
 
----
+## 🔬 Em destaque: PROVA.
+
+**Não acredite no meu currículo. Teste.** Cada habilidade do meu currículo vira um ensaio que você executa contra a API real.
+
+[![Site](https://img.shields.io/badge/site-andressavcon.com.br-F2A93B?style=for-the-badge)](https://www.andressavcon.com.br)
+[![Código](https://img.shields.io/badge/código-portfolio-181717?style=for-the-badge&logo=github)](https://github.com/Andressavcon/portfolio)
+
+- **Back-end:** Java 21, Spring Boot 4, Flyway, OpenAPI pública, rate limiting
+- **Front-end:** Next.js 16, React 19, TypeScript, Tailwind CSS, três idiomas, Vitest
+- **Infra:** Docker, Google Cloud, HTTPS com Caddy, CI/CD com GitHub Actions
 
 ## 🧰 Stack
 
-### Backend e APIs
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-007ACC?style=for-the-badge)
-
-### Frontend e UI
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Bancos de Dados e Segurança
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak-A61C00?style=for-the-badge&logo=keycloak&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 
+## 💼 Experiência
 
-### Testes e Qualidade de Código
-![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![PMD](https://img.shields.io/badge/PMD-Analyst-AA2222?style=for-the-badge)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
-![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=for-the-badge&logo=prettier&logoColor=black)
+**WEG · Desenvolvedora Full Stack** · nov/2024 – atual
 
+- API de validação automática de montagens em CAD, com fila e tarefas agendadas, em produção desde 2025
+- Plataforma de notas técnicas com integrações entre sistemas, tradução com IA generativa, versões com Hibernate Envers e testes automatizados
 
-### Ferramentas e Documentação
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 💼 Experiência Principal
-
-### WEG — Desenvolvedora Full Stack (Engenharia de Produto)
-📅 Nov 2024 — Presente
-
-#### 🤖 Automação de Engenharia & CAD
-Desenvolvimento de um sistema para validação e montagem de componentes de engenharia.
-- **Contribuições:** Implementação de módulo backend em Java com arquitetura baseada em filas e priorização para reduzir o tempo de validação manual. Criação de aplicação desktop em C#/.NET integrada via API para automação e execução de montagens virtuais em softwares CAD.
-- **Impacto:** Redução do tempo de validação e eliminação de verificações manuais repetitivas.
-
-#### 📊 Digitalização & Segurança (Migração de Sistemas)
-Substituição de fluxos baseados em planilhas por sistema centralizado de gestão técnica.
-- **Contribuições:** Desenvolvimento de painéis CRUD com atualizações em tempo real utilizando React/Next.js e persistência em PostgreSQL. Estruturação do controle de identidade e acessos via Keycloak.
-- **Impacto:** Eliminação de retrabalho, centralização do controle de acesso e melhoria na rastreabilidade das informações.
-
-#### 🌐 Arquitetura Multilíngue com Inteligência Artificial
-Criação de sistema de documentação e notas técnicas com suporte a múltiplos idiomas.
-- **Contribuições:** Arquitetura do sistema com suporte a internacionalização (i18n). Implementação de integrações automáticas com sistemas corporativos e serviço de IA para tradução técnica e padronização terminológica, com dados estruturados em MongoDB.
-- **Impacto:** Agilidade na comunicação e distribuição de dados técnicos entre departamentos.
-
----
+> Os projetos da empresa são privados. O PROVA. mostra as mesmas técnicas em código aberto.
 
 ## 📫 Contato
 
-📍 Jaraguá do Sul, SC — Brasil  
-📧 andressavconrado@gmail.com  
-💼 [LinkedIn](https://www.linkedin.com/in/andressavcon/)  
-🌐 [Portfólio](https://andressavcon.netlify.app/)
+[LinkedIn](https://www.linkedin.com/in/andressavcon/) · [E-mail](mailto:andressavconrado@gmail.com) · [Portfólio](https://www.andressavcon.com.br)
